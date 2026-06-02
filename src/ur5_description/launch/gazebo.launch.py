@@ -23,7 +23,9 @@ def generate_launch_description():
     gazebo_resource_path = SetEnvironmentVariable(
         name="GZ_SIM_RESOURCE_PATH",
         value=[
-            str(Path(ur5_description).parent.resolve())
+            str(Path(ur5_description).parent.resolve()),
+            os.pathsep,
+            os.path.join(ur5_description, "models")
             ]
         )
     

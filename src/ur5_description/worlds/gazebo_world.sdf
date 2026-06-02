@@ -71,6 +71,8 @@
       <pose>0 0 0 0 0 0</pose>
       <self_collide>false</self_collide>
     </model>
+
+
     <light name='sun' type='directional'>
       <pose>0 0 5 0 0 0</pose>
       <cast_shadows>true</cast_shadows>
@@ -90,10 +92,10 @@
         <falloff>0</falloff>
       </spot>
     </light>
-
+    
     <model name="camera">
       <static>true</static>
-      <pose>0 0 1.5 0 1.57 0</pose>
+      <pose>-0.5 0 0.85 0 1.5708 0</pose>
       <link name="link">
         <pose>0.05 0.05 0.05 0 0 0</pose>
         <inertial>
@@ -161,12 +163,63 @@
         <visual name="visual">
           <geometry>
             <box>
-              <size>0.01 0.01 0.01</size>
+              <size>0.001 0.001 0.001</size>
             </box>
           </geometry>
         </visual>  
       </link>
     </model>
+
+    <!-- chessboard -->
+    <include>
+      <uri>model://charuco_board</uri>
+        <pose>-0.5 0 0.0 0 0 0</pose>
+      <static>1</static>
+    </include>
+
+
+
+    <!-- chessboard 
+    <include>
+      <uri>model://chessboard</uri>
+        <pose>-0.5 0 0.0 0 0 0</pose>
+      <static>1</static>
+    </include>-->
+
+<!-- White pieces -->
+<!-- bishopW1 
+   <include>
+      <uri>model://bishopW1</uri>
+         <pose>-0.51 -0.01 0.03 0 0 0</pose>
+   </include> 
+
+<!-- bishopW2 
+     <include>
+      <uri>model://bishopW2</uri>
+      <pose>-0.58 -0.014 0.03 0 0 0</pose>
+    </include> -->
+<!-- pawnW1 -->
+    <include>
+      <uri>model://pawnW5</uri>
+      <pose>-0.44 -0.02 0.03 0 0.0 0</pose>
+    </include> 
+<!-- pawnW2 
+    <include>
+      <uri>model://pawnW2</uri>
+      <pose>-0.39 0.0 0.03 0 0 0</pose>
+    </include> -->
+<!-- pawnW3 
+    <include>
+      <uri>model://pawnW3</uri>
+      <pose>-0.512 -0.01 0.03 0 0.0 0</pose>
+    </include> 
+    <include>
+      <uri>model://pawnW4</uri>
+      <pose>-0.58 -0.02 0.03 0 0.0 0</pose>
+    </include> -->
+
+  
+  
   </world>
 
 </sdf>

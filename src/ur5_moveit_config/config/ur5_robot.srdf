@@ -41,6 +41,12 @@
         <joint name="wrist_2_joint" value="4.6863"/>
         <joint name="wrist_3_joint" value="1.6315"/>
     </group_state>
+    <group_state name="close" group="hand">
+        <joint name="robotiq_85_left_knuckle_joint" value="0.8028"/>
+    </group_state>
+    <group_state name="open" group="hand">
+        <joint name="robotiq_85_left_knuckle_joint" value="0"/>
+    </group_state>
     <!--END EFFECTOR: Purpose: Represent information about an end effector.-->
     <end_effector name="hand" parent_link="wrist_3_link" group="hand"/>
     <!--VIRTUAL JOINT: Purpose: this element defines a virtual joint between a robot link and an external frame of reference (considered fixed with respect to the robot)-->

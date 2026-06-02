@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <model name="pawnW5">
+    <static>false</static>
+
+    <link name="link">
+      <gravity>true</gravity>
+      <self_collide>false</self_collide>
+      <kinematic>false</kinematic>
+
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://pawnW5/meshes/pawn.dae</uri>
+            <scale>0.004 0.004 0.004</scale>
+          </mesh>
+        </geometry>
+      </visual>
+
+      <collision name="collision">
+        <pose>0 0 0.025 0 0 0</pose>
+        <geometry>
+          <cylinder>
+            <radius>0.018</radius>
+            <length>0.05</length>
+          </cylinder>
+        </geometry>
+
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.5</mu>
+              <mu2>1.5</mu2>
+            </ode>
+          </friction>
+
+          <contact>
+            <ode>
+              <kp>1000000</kp>
+              <kd>10</kd>
+              <max_vel>0.01</max_vel>
+              <min_depth>0.001</min_depth>
+            </ode>
+          </contact>
+        </surface>
+      </collision>
+
+      <inertial>
+        <pose>0 0 0.025 0 0 0</pose>
+        <mass>0.08</mass>
+        <inertia>
+          <ixx>0.00005</ixx>
+          <iyy>0.00005</iyy>
+          <izz>0.00005</izz>
+        </inertia>
+      </inertial>
+    </link>
+  </model>
+</sdf>

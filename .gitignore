@@ -1,0 +1,30 @@
+# ROS2 / colcon generated folders
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Gazebo / simulation cache
+.gazebo/
+.ignition/
+
+*.png

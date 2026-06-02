@@ -450,7 +450,7 @@
 
 
   <xacro:arg name="initial_positions_file" default="initial_positions.yaml" />
-
+    
     <xacro:include filename="ur5_robot.ros2_control.xacro" />
     <xacro:include filename="ur5_robot.gazebo.xacro" />
 
